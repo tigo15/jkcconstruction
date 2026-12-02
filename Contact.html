@@ -78,56 +78,76 @@
                 </div>
             </div>
 
-            <div class="contact-box">
-                <h2>Send Us a Message!</h2>
-                <div class="title-bar" style="margin:0 0 26px"></div>
 
-                <form id="contactForm">
-                    <div class="form-grid">
-                        <div class="field">
-                            <label for="name">Name *</label>
-                            <input id="name" required placeholder="Your Name">
-                        </div>
-                        <div class="field">
-                            <label for="email">Email *</label>
-                            <input id="email" type="email" required placeholder="Your Email">
-                        </div>
-                        <div class="field full">
-                            <label for="subject">
-                                Subject
-                            </label>
-                            <select id="subject">
-                                <option>
-                                    General Inquiry
-                                </option>
-                                <option>
-                                    Residential Project
-                                </option>
-                                <option>
-                                    Additional Services
-                                </option>
-                                <option>
-                                    Touch-Ups
-                                </option>
-                                <option>
-                                    Request a Quotation
-                                </option>
-                            </select>
-                        </div>
-                        <div class="field full">
-                            <label for="message">
-                                Message *
-                            </label>
-                            <textarea id="message" required placeholder="Tell us about your project/request..."></textarea>
-                        </div>
-                        <div class="field full">
-                            <button class="btn" type="submit">
-                                Send Message
-                            </button>
-                        </div>
-                    </div>
-                </form>
+<div class="contact-box">
+    <h2>Send Us a Message!</h2>
+    <div class="title-bar" style="margin:0 0 26px"></div>
+
+    <form
+        id="contactForm"
+        action="https://formsubmit.co/swartsmiguel30@gmail.com"
+        method="POST">
+
+        <!-- Email configuration -->
+        <input type="hidden" name="_subject"
+               value="New JKC Construction Enquiry">
+
+        <input type="hidden" name="_template"
+               value="table">
+
+        <div class="form-grid">
+
+            <div class="field">
+                <label for="name">Name *</label>
+                <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    required
+                    placeholder="Your Name">
             </div>
+
+            <div class="field">
+                <label for="email">Email *</label>
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="Your Email">
+            </div>
+
+            <div class="field full">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                    <option>General Inquiry</option>
+                    <option>Residential Project</option>
+                    <option>Additional Services</option>
+                    <option>Touch-Ups</option>
+                    <option>Request a Quotation</option>
+                </select>
+            </div>
+
+            <div class="field full">
+                <label for="message">Message *</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    required
+                    placeholder="Tell us about your project/request...">
+                </textarea>
+            </div>
+
+            <div class="field full">
+                <button class="btn" type="submit">
+                    Send Message
+                </button>
+            </div>
+
+        </div>
+    </form>
+</div>
+
         </section>
 
     </main>
